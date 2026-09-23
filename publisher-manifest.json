@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "27f6d28685a68389e7580e24",
+  "owner": "apftndw",
+  "repo": "page-43ce8f43c96d1c72a54c79f8",
+  "title": "ladr",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "43ce8f43c96d1c72a54c79f8",
+      "a": "ladr",
+      "b": "2027官方最新地址导航",
+      "entity": "ladr",
+      "brand": "ladr",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "648bbcd9fca4c7ca38df49f2533f34de16937b6a3baa5616b53b151668dae932",
+      "content": {
+        "primary_entity": "ladr",
+        "keyword1": "ladr",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选客户端，再导入 ladr 订阅。",
+          "AI_CLIENTS_TITLE": "客户端与设备选择",
+          "AI_CLOSING_TEXT": "选好套餐后在对应客户端导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置 ladr",
+          "AI_DESCRIPTION": "，围绕设备数量、流量周期和线路类型提供三档可选方案。基础版适合手机与平板轻度使用，旗舰版支持五台设备并优化游戏与流媒体线路，团队版面向多设备与企业路由需求。按年付可降低月均成本，订阅导入后即可在常用客户端切换节点。",
+          "AI_FEATURES_INTRO": "从套餐流量、设备数量与订阅周期三个角度说明如何选择。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备，适合手机与平板日常浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备，含 IPLC 专线与流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备，支持企业定制路由与高带宽节点。",
+          "AI_FEATURE_TITLE_1": "按月需求匹配",
+          "AI_FEATURE_TITLE_2": "设备与线路兼顾",
+          "AI_FEATURE_TITLE_3": "周期与成本权衡",
+          "AI_GUIDE_INTRO": "先确定设备数量与流量需求，再选择套餐并配置订阅。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "ladr 提供多档海外加速套餐，按设备数量与流量需求选择，在常用的客户端导入订阅即可使用。三档方案覆盖个人日常、流媒体游戏和团队多设备场景。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备需求",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "支持按年付降低月均成本",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量需求，在基础版、旗舰版与团队版之间选择。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的设备数量与线路类型，检查是否符合当前使用场景。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入 ladr 订阅，按客户端文档完成节点连接与切换。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "ladr 海外加速套餐",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版在流量上有何区别？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 极速流量，旗舰版每月 300GB。若日常浏览与短视频为主，基础版基本够用；偏好高清流媒体或频繁下载，建议选择旗舰版。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时连几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备在线，旗舰版支持 5 台，团队版支持 20 台。多设备场景建议按常用设备总数向上取一档，留出余量。",
+          "AI_FAQ_QUESTION_3": "年付会比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。年付相当于按月支付十个月的费用。",
+          "AI_FAQ_QUESTION_4": "不同系统该用哪个客户端？",
+          "AI_FAQ_ANSWER_4": "根据设备系统选择对应客户端，Windows、macOS、Android、iOS 各有常用工具。获取订阅链接后按客户端文档导入，具体兼容情况以实际配置为准。",
+          "AI_FAQ_QUESTION_5": "团队版是否适合小型工作室？",
+          "AI_FAQ_ANSWER_5": "团队版提供 1000GB 月流量与 20 台设备在线，并可定制路由，适合成员设备集中管理的小型团队。若人数较少，旗舰版通常已够用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "daupvy.cn",
+    "host": "daupvy.cn"
+  },
+  "file_hashes": {
+    "index.html": "25934c98b40b8648d64b38aaeb218f84a044d92ede60d414dc4978dbb1416224",
+    "sitemap.xml": "a578508cea60ad4400b65409364bd90bc0d2b403571b1a357563ae209811b4c7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c6de29ed51ae6f1374c739c422f946635f0d64eb529c851ea7ded53596bc58b7",
+    "robots.txt": "73aa604f8911e9e5447ce728094afcf91d7b29475f9003c83c7ddda5b635a067",
+    "bdc16f209b1443055fc28cd5b19c74f8.txt": "5d46eaace8d742f5bfa30db0108ea5563dde2676531366e5b7af565cf35d1cbe"
+  },
+  "revision": "f1592a5f7248f4013d0f28ddfc176cc04147366c9a4f7c172740dd62921235bd"
+}
